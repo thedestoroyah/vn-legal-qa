@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "title": "PHÁT TRIỂN HỆ THỐNG HỎI ĐÁP PHÁP LUẬT VIỆT NAM DỰA TRÊN AGENTIC-RAG VỚI TRUY XUẤT CĂN CỨ THEO HIỆU LỰC VÀ KIỂM CHỨNG TRÍCH DẪN",
+  "short": "Hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG",
+  "report": "BÁO CÁO TIẾN ĐỘ TUẦN 15 (ĐỢT 14)",
+  "course": "ĐỒ ÁN CÔNG NGHỆ THÔNG TIN",
+  "week": "Tuần 15 / Đợt 14 (23/11 – 29/11/2026)",
+  "dates": "23/11 – 29/11/2026",
+  "code": "ĐA127",
+  "supervisor": "PGS.TS. Lê Anh Cường",
+  "students": [
+   "Phạm Huỳnh Quốc Đạt - 52300098",
+   "Hoàng Sinh Hùng - 52300106"
+  ],
+  "date": "29/11/2026",
+  "footer": "ĐA127 2026–2027 | Hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG | Báo cáo tuần 15 (Đợt 14)",
+  "title_vi": "Phát triển hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG với truy xuất căn cứ theo hiệu lực và kiểm chứng trích dẫn",
+  "title_en": "Developing a Vietnamese Legal Question Answering System based on Agentic-RAG with Temporally-Aware Legal Retrieval and Citation Verification"
+ },
+ "summary": "Tuần 15 (tương ứng Đợt 14 trên hệ thống ELIT: 23/11 – 29/11/2026) là tuần kết thúc Sprint 6. Nhóm đã hoàn thiện toàn bộ bản báo cáo Word cuối kỳ (LeAnhCuong_52300098_52300106.docx), cập nhật mục lục và danh mục hình bảng, đánh số công thức toán học, kiểm tra đạo văn qua Turnitin và thiết kế xong Poster dự án khổ A1 theo mẫu của Khoa. Video demo 4 kịch bản đang trong quá trình hoàn tất; phần xin chữ ký GVHD vào bản kế hoạch và xuất PDF đóng gói nộp ELIT sẽ thực hiện đầu tuần 16 trước hạn chót 04/12/2026.",
+ "ch1": {
+  "title": "TIẾN ĐỘ THỰC HIỆN VÀ KẾT QUẢ ĐẠT ĐƯỢC TUẦN NÀY",
+  "intro": "Tuần 15 (23/11 – 29/11/2026, tương ứng Đợt 14 trên hệ thống ELIT) là tuần hoàn tất Sprint 6 (16/11 – 27/11, Đóng gói và hoàn thiện). Trong tuần này, nhóm tập trung rà soát kỹ thuật bản báo cáo cuối kỳ trên Microsoft Word, kiểm tra đạo văn Turnitin, thiết kế Poster học thuật khổ A1 và quay video demo hệ thống. Tác tử, prompt và tập kiểm thử giữ nguyên từ mốc đóng băng tính năng nên toàn bộ số liệu thực nghiệm RQ1–RQ4 không thay đổi.",
+  "sections": [
+   {
+    "h": "Hoàn thiện kỹ thuật bản báo cáo cuối kỳ (24/11 – 27/11)",
+    "text": "Nhóm mở và rà soát trực tiếp toàn văn báo cáo trên Microsoft Word, xử lý dứt điểm các lỗi số trang mục lục, chú thích bảng biểu, tham chiếu chéo và trình bày bảng trước khi chốt tệp LeAnhCuong_52300098_52300106.docx.",
+    "table": {
+     "caption": "Bảng 1.1. Các hạng mục hoàn thiện trên bản báo cáo cuối kỳ",
+     "head": [
+      "Hạng mục rà soát",
+      "Nội dung cập nhật chi tiết",
+      "Tình trạng"
+     ],
+     "rows": [
+      [
+       "Tên tệp và mục lục",
+       "Đặt tên LeAnhCuong_52300098_52300106.docx; đánh số La Mã x–xii cho phần đầu, cập nhật số trang Chương 1–6 (trang 1–64)",
+       "Xong (25/11)"
+      ],
+      [
+       "Danh mục hình, bảng",
+       "Bổ sung chú thích Bảng 1.1 (trang 5); đủ 16 hình vẽ và 20 bảng biểu khớp số trang thực tế",
+       "Xong (25/11)"
+      ],
+      [
+       "Công thức Chương 3",
+       "Đánh số thứ tự đồng bộ từ (3.1) đến (3.5) cho BM25, IDF, RRF, Cross-Encoder và RAG",
+       "Xong (25/11)"
+      ],
+      [
+       "Tham chiếu và dòng lẻ",
+       "Chỉnh câu dẫn tham chiếu Bảng 3.1, Bảng 5.5; ngắt dòng khoảng tin cậy trong bảng Chương 5 để không tràn ô",
+       "Xong (25/11)"
+      ],
+      [
+       "Dọn chú thích nháp",
+       "Xóa toàn bộ comment rà soát nội bộ trong tệp Word, kiểm tra ngắt trang giữa các chương",
+       "Xong (27/11)"
+      ],
+      [
+       "Kiểm tra đạo văn",
+       "Chạy kiểm tra tỷ lệ trùng lặp của toàn văn báo cáo qua hệ thống Turnitin",
+       "Xong"
+      ]
+     ]
+    },
+    "after": "Sau đợt rà soát ngày 27/11, bản báo cáo cuối kỳ đã đạt trạng thái hoàn chỉnh về nội dung và thể thức (phần đầu đánh số La Mã đến xii, phần nội dung chính và tài liệu tham khảo dài 64 trang, nằm gọn trong khung 30–80 trang của Khoa)."
+   },
+   {
+    "h": "Thiết kế Poster dự án CNTT khổ A1 (27/11 – 28/11)",
+    "items": [
+     [
+      "Công cụ dựng Poster",
+      "xây dựng script tự động docs/poster/build_poster.py dựa trên mẫu chính thức Mẫu_poster dự án CNTT.pptx của Khoa CNTT, giúp căn chỉnh chính xác bố cục khổ A1 và tái tạo nhanh khi cần chỉnh sửa."
+     ],
+     [
+      "Nội dung trình bày",
+      "tóm tắt bài toán hiệu lực pháp luật theo thời điểm và kiểm chứng trích dẫn, sơ đồ kiến trúc Agentic-RAG trên LangGraph, bảng kết quả chính của 4 câu hỏi nghiên cứu RQ1–RQ4 (209 câu kiểm thử, 32 câu có mốc thời gian, phép thử tiêm trích dẫn sai bắt 96/97 mồi)."
+     ],
+     [
+      "Mã QR và bản xuất",
+      "tích hợp hàm sinh mã QR chuẩn ISO/IEC 18004 trỏ trực tiếp tới kho mã nguồn GitHub của đề tài; xuất bản hoàn chỉnh Poster_DA127_52300098_52300106_v2.pptx kèm ảnh độ phân giải cao (.png)."
+     ]
+    ]
+   },
+   {
+    "h": "Kiểm tra đạo văn Turnitin và chuẩn bị hồ sơ bảo vệ",
+    "items": [
+     [
+      "Kiểm tra Turnitin",
+      "đã thực hiện kiểm tra đạo văn toàn văn báo cáo trên Turnitin theo đúng yêu cầu của Khoa trước tuần nộp cuối kỳ."
+     ],
+     [
+      "Video demo 4 kịch bản",
+      "đang thực hiện quay và biên tập video 3–5 phút minh họa 4 kịch bản tiêu biểu (câu hỏi tình huống, câu hỏi có mốc thời gian năm 2020 áp dụng BLLĐ 2012, câu ngoài phạm vi bị từ chối và câu tra cứu trực tiếp điều luật)."
+     ],
+     [
+      "Hồ sơ nộp ELIT",
+      "các thành phần mã nguồn, tệp hướng dẫn readme.txt, bộ chỉ mục chroma_db.zip và slide bảo vệ 17 trang đã sẵn sàng; còn bước xin chữ ký xác nhận của GVHD vào bản kế hoạch và ký tên xuất PDF báo cáo."
+     ]
+    ]
+   },
+   {
+    "h": "Phần việc của từng thành viên",
+    "items": [
+     [
+      "Hoàng Sinh Hùng",
+      "rà soát toàn văn báo cáo trên Microsoft Word, cập nhật mục lục và danh mục 16 hình, 20 bảng, đánh số công thức (3.1)–(3.5), chỉnh tham chiếu và dòng lẻ, xóa comment hoàn thiện tệp LeAnhCuong_52300098_52300106.docx; thiết kế Poster khổ A1 (build_poster.py); kiểm tra Turnitin."
+     ],
+     [
+      "Phạm Huỳnh Quốc Đạt",
+      "phối hợp kiểm tra kỹ thuật mã nguồn (393 kiểm thử tự động đạt), chuẩn bị môi trường Docker và bộ chỉ mục nộp kèm, thực hiện quay video demo 4 kịch bản và rà soát kịch bản thuyết trình 17 slide."
+     ]
+    ]
+   }
+  ]
+ },
+ "ch2": {
+  "title": "ĐÁNH GIÁ TIẾN ĐỘ SO VỚI KẾ HOẠCH CỦA KHOA",
+  "intro": "Đề tài thực hiện từ 15/08 đến 04/12/2026 (khoảng 16 tuần) theo đề cương cập nhật. Đến hết ngày 29/11/2026 đã trôi qua 106/112 ngày, tức 95% tổng quỹ thời gian thực hiện đề tài.",
+  "table": {
+   "caption": "Bảng 2.1. Đối chiếu kế hoạch trong đề cương và tình trạng của nhóm",
+   "head": [
+    "Tuần",
+    "Giai đoạn theo đề cương",
+    "Tình trạng"
+   ],
+   "rows": [
+    [
+     "1 – 8",
+     "Giai đoạn 0 (15/08 – 08/10): khảo sát, đề cương",
+     "Hoàn thành"
+    ],
+    [
+     "8 – 9",
+     "Sprint 1 (09/10 – 14/10): dữ liệu và nền tảng",
+     "Hoàn thành"
+    ],
+    [
+     "9 – 10",
+     "Sprint 2 (15/10 – 21/10): truy xuất, RQ1, RQ2; báo cáo giữa kỳ 22/10",
+     "Hoàn thành"
+    ],
+    [
+     "10 – 11",
+     "Sprint 3 (22/10 – 28/10): tác tử Agentic-RAG",
+     "Hoàn thành sớm (16/10)"
+    ],
+    [
+     "11 – 12",
+     "Sprint 4 (29/10 – 04/11): tích hợp hệ thống, đánh giá câu trả lời",
+     "Hoàn thành"
+    ],
+    [
+     "12 – 13",
+     "Sprint 5 (05/11 – 15/11): thực nghiệm đầy đủ, đóng băng 12/11",
+     "Hoàn thành"
+    ],
+    [
+     "14 – 15",
+     "Sprint 6 (16/11 – 27/11): đóng gói, hoàn thiện báo cáo, Turnitin, Poster",
+     "Đạt 95%: báo cáo, Turnitin, Poster, slide xong; đang quay video"
+    ],
+    [
+     "16",
+     "Dự phòng (30/11 – 03/12): xin chữ ký GVHD, xuất PDF, nộp ELIT hạn 04/12",
+     "Sắp thực hiện"
+    ],
+    [
+     "Sau 04/12",
+     "Bảo vệ trước hội đồng phản biện",
+     "Chưa đến hạn"
+    ]
+   ]
+  },
+  "verdict": [
+   [
+    "Tổng thể",
+    "bám sát lộ trình đề ra: 76/79 hạng mục trong kế hoạch chi tiết đã hoàn thành (96%), không tính 5 hạng mục đã hủy; đạt mốc hoàn chỉnh nội dung báo cáo ngày 27/11."
+   ],
+   [
+    "Điểm nổi bật",
+    "hoàn thành thêm Poster dự án CNTT khổ A1 theo mẫu chính thức của Khoa (ngoài danh mục tối thiểu ban đầu) và đã kiểm tra xong Turnitin."
+   ],
+   [
+    "Cần hoàn tất đầu tuần 16",
+    "hoàn thiện video demo 4 kịch bản (đang làm), xin chữ ký xác nhận của GVHD vào bản kế hoạch, ký cam đoan, xuất PDF và đóng gói tệp zip nộp lên ELIT trước 23:59 ngày 04/12."
+   ]
+  ]
+ },
+ "ch3": {
+  "title": "KẾ HOẠCH CHI TIẾT TỪ NAY ĐẾN KHI KẾT THÚC ĐỀ TÀI",
+  "intro": "Hạn chót nộp hồ sơ cuối kỳ trên hệ thống ELIT là 23:59 ngày 04/12/2026 (nhóm đặt mục tiêu đóng gói và nộp trong ngày 03/12/2026 để có 1 ngày dự phòng kỹ thuật).",
+  "weeks": [
+   {
+    "name": "Đầu tuần 16",
+    "dates": "30/11 – 02/12/2026",
+    "goal": "Chốt video và chữ ký",
+    "items": [
+     "Hoàn tất quay và kiểm tra video demo 4 kịch bản (3–5 phút)",
+     "Xin chữ ký xác nhận của GVHD vào bản kế hoạch thực hiện và scan PDF",
+     "Hai sinh viên ký tên trang lời cảm ơn, cam đoan; xuất PDF báo cáo cuối kỳ"
+    ]
+   },
+   {
+    "name": "Giữa tuần 16",
+    "dates": "03/12 – 04/12/2026",
+    "goal": "Đóng gói và nộp ELIT",
+    "items": [
+     "Đóng gói 52300098_52300106.zip: báo cáo PDF, scan kế hoạch có chữ ký GVHD, thư mục source, chroma_db.zip, readme.txt",
+     "Kiểm tra giải nén thử và nộp lên ELIT ngày 03/12 (hạn chót 23:59 ngày 04/12)",
+     "In quyển báo cáo và chuẩn bị bản in Poster nếu hội đồng yêu cầu"
+    ]
+   },
+   {
+    "name": "Tuần 17+",
+    "dates": "Sau 04/12/2026",
+    "goal": "Bảo vệ phản biện",
+    "items": [
+     "Tập dượt thuyết trình 17 slide kết hợp demo trực tiếp (bấm giờ dưới 15 phút)",
+     "Chuẩn bị câu trả lời cho các câu hỏi phản biện về RQ1–RQ4 và giới hạn hệ thống",
+     "Tham gia bảo vệ trước hai giảng viên phản biện theo lịch của Khoa"
+    ]
+   }
+  ],
+  "after": "Sau khi nộp ELIT ngày 03/12, nhóm chỉ tập trung luyện tập thuyết trình và kiểm tra môi trường demo phục vụ buổi bảo vệ."
+ },
+ "ch4": {
+  "title": "KHÓ KHĂN, RỦI RO VÀ GIẢI PHÁP KHẮC PHỤC",
+  "rows": [
+   [
+    "Cần xin chữ ký xác nhận của GVHD vào bản kế hoạch kịp trước hạn nộp ELIT 04/12",
+    "Đang thực hiện: chủ động gửi bản kế hoạch cập nhật tới Đợt 14 và liên hệ GVHD ngay đầu tuần 16 (30/11 – 02/12) để ký xác nhận và scan đính kèm."
+   ],
+   [
+    "Dịch vụ Gemini đôi lúc báo lỗi quá tải (503) khi quay video demo liên tục 4 kịch bản",
+    "Giảm thiểu: kiểm tra endpoint /health trước khi quay, chọn khung giờ ổn định; video demo sau khi quay xong đồng thời làm phương án dự phòng cho buổi bảo vệ."
+   ],
+   [
+    "Sai lệch số trang mục lục và thiếu Bảng 1.1 khi chuyển từ công cụ tự động sang bản in",
+    "Đã xử lý: mở trực tiếp trên Microsoft Word để cập nhật mục lục La Mã (x–xii), bổ sung Bảng 1.1 (đủ 20 bảng, 16 hình) và kiểm tra ngắt trang từng chương."
+   ],
+   [
+    "Công thức toán học Chương 3 chưa đánh số và một số ô khoảng tin cậy Chương 5 bị sát lề",
+    "Đã xử lý: đánh số chuẩn (3.1)–(3.5) cho các công thức tại Chương 3 và chỉnh ngắt dòng trong bảng Chương 5 trên bản Word hoàn chỉnh."
+   ],
+   [
+    "Docker lần chạy đầu trên máy mới cần tải khoảng 7 GB mô hình embedding và reranker",
+    "Đang theo dõi: đã ghi rõ dung lượng, thời gian tải và cách gắn thư mục bộ nhớ đệm mô hình trong tệp readme.txt của gói nộp ELIT."
+   ],
+   [
+    "Giới hạn thực nghiệm (bộ chấm LLM dễ dãi ở Faithfulness, cỡ mẫu câu có mốc thời gian 32 câu)",
+    "Chấp nhận, ghi vào giới hạn: dựa chính vào Citation Precision/Recall và tỷ lệ đúng phiên bản; đã phân tích minh bạch tại Chương 5 và mục 6.2."
+   ]
+  ],
+  "resolved": [
+   [
+    "Kiểm tra trang trắng và cập nhật mục lục bằng Microsoft Word (tồn đọng từ tuần 14)",
+    "đã mở và rà soát trực tiếp trên Microsoft Word từ 24/11 đến 27/11, cập nhật toàn bộ số trang và xóa hết comment nháp."
+   ],
+   [
+    "Kiểm tra đạo văn trên hệ thống Turnitin",
+    "nhóm đã hoàn thành kiểm tra Turnitin cho bản báo cáo hoàn chỉnh trong tuần 15."
+   ]
+  ]
+ },
+ "notes": [
+  "Em chào thầy. Hôm nay nhóm em báo cáo tiến độ tuần 15, tương ứng Đợt 14 từ ngày 23/11 đến 29/11/2026 của đề tài ĐA127: Phát triển hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG với truy xuất căn cứ theo hiệu lực và kiểm chứng trích dẫn. Đây là tuần kết thúc Sprint 6. Ba kết quả chính của tuần gồm: hoàn thiện bản báo cáo Word cuối kỳ trên Microsoft Word, kiểm tra xong đạo văn Turnitin, và thiết kế xong Poster dự án khổ A1 theo mẫu của Khoa.",
+  "Đây là các con số tổng hợp đến hết ngày 29/11. Toàn văn báo cáo có phần đầu đánh số La Mã đến xii và 64 trang nội dung chính từ Chương 1 đến Tài liệu tham khảo, kèm 16 hình vẽ và 20 bảng biểu đều khớp số trang trong danh mục. Nhóm đã hoàn thành kiểm tra Turnitin, dựng xong Poster khổ A1 và đạt 76 trên 79 hạng mục kế hoạch, tương đương 96%. Hai việc đang hoàn tất cho tuần cuối là quay xong video demo bốn kịch bản và xin chữ ký xác nhận của thầy để đóng gói nộp ELIT.",
+  "Kết quả thứ nhất là hoàn thiện kỹ thuật bản báo cáo cuối kỳ trên Microsoft Word, lưu thành tệp LeAnhCuong_52300098_52300106.docx. Nhóm đã cập nhật lại mục lục với số trang La Mã x đến xii cho phần đầu và trang 1 đến 64 cho phần nội dung; bổ sung chú thích Bảng 1.1 để danh mục đủ 20 bảng và 16 hình; đánh số thứ tự từ 3.1 đến 3.5 cho năm công thức ở Chương 3; chỉnh lại các câu dẫn tham chiếu, ngắt dòng khoảng tin cậy trong bảng Chương 5 và xóa toàn bộ comment nháp.",
+  "Kết quả thứ hai là thiết kế Poster dự án CNTT khổ A1. Nhóm xây dựng script build_poster.py dựa trên mẫu chính thức của Khoa CNTT để sinh tệp PowerPoint và ảnh độ phân giải cao. Poster trình bày trọn vẹn bối cảnh bài toán hiệu lực pháp luật, kiến trúc tác tử LangGraph, kết quả thực nghiệm bốn câu hỏi nghiên cứu RQ1 đến RQ4 và tích hợp mã QR trỏ trực tiếp tới kho mã nguồn GitHub của nhóm.",
+  "Kết quả thứ ba là kiểm tra đạo văn Turnitin và chuẩn bị bộ hồ sơ cuối kỳ. Nhóm đã chạy kiểm tra Turnitin cho bản báo cáo hoàn chỉnh. Hiện tại video demo bốn kịch bản đang được hoàn thiện; trong khi đó thư mục mã nguồn, tệp hướng dẫn readme.txt, bộ chỉ mục chroma_db.zip và bộ 17 slide bảo vệ đã sẵn sàng để đóng gói.",
+  "Về phân công công việc trong tuần: bạn Hùng phụ trách rà soát trực tiếp báo cáo trên Microsoft Word, cập nhật mục lục, danh mục hình bảng, đánh số công thức Chương 3, thiết kế Poster khổ A1 và kiểm tra Turnitin. Bạn Đạt phụ trách đảm bảo bộ kiểm thử tự động 393 test và Docker, chuẩn bị bộ chỉ mục nộp kèm và thực hiện quay video demo bốn kịch bản.",
+  "Đối chiếu với lộ trình 16 tuần của đề tài, đến ngày 29/11 nhóm đã đi qua 95% quỹ thời gian và hoàn thành 76 trên 79 hạng mục, đạt 96%. Các Sprint từ 1 đến 5 đã hoàn tất từ trước; Sprint 6 đã xong phần báo cáo, Turnitin, Poster và slide bảo vệ, chỉ còn hoàn thiện nốt video demo và thủ tục ký nộp trong tuần 16.",
+  "Kế hoạch tuần cuối cùng được chia thành ba chặng rõ ràng. Từ 30/11 đến 02/12, nhóm hoàn tất video demo bốn kịch bản, xin chữ ký xác nhận của thầy vào bản kế hoạch, ký cam đoan và xuất bản PDF cuối kỳ. Ngày 03/12 nhóm đóng gói tệp zip đúng quy định và nộp lên hệ thống ELIT trước hạn chót 23:59 ngày 04/12. Sau ngày 04/12 nhóm tập trung luyện tập thuyết trình bảo vệ dưới 15 phút.",
+  "Về khó khăn và rủi ro, hai tồn đọng kỹ thuật của tuần trước là lỗi số trang mục lục khi thiếu Microsoft Word và việc kiểm tra Turnitin đều đã được xử lý dứt điểm. Rủi ro cần ưu tiên nhất đầu tuần 16 là kịp xin chữ ký xác nhận của thầy vào bản kế hoạch trước hạn nộp, và chọn khung giờ API Gemini ổn định để hoàn tất video demo.",
+  "Tóm lại, trong Đợt 14 nhóm đã hoàn thiện bản báo cáo Word cuối kỳ, kiểm tra xong Turnitin và làm xong Poster khổ A1, giữ nguyên tính nhất quán của toàn bộ số liệu thực nghiệm. Sang đầu tuần 16 nhóm sẽ hoàn tất video demo, xin chữ ký xác nhận của thầy, xuất PDF và nộp đúng hạn lên ELIT. Em xin trân trọng cảm ơn thầy đã lắng nghe."
+ ]
+}
