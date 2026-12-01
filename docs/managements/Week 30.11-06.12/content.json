@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "title": "PHÁT TRIỂN HỆ THỐNG HỎI ĐÁP PHÁP LUẬT VIỆT NAM DỰA TRÊN AGENTIC-RAG VỚI TRUY XUẤT CĂN CỨ THEO HIỆU LỰC VÀ KIỂM CHỨNG TRÍCH DẪN",
+  "short": "Hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG",
+  "report": "BÁO CÁO TIẾN ĐỘ TUẦN 16 (ĐỢT 15)",
+  "course": "ĐỒ ÁN CÔNG NGHỆ THÔNG TIN",
+  "week": "Tuần 16 / Đợt 15 (30/11 – 06/12/2026)",
+  "dates": "30/11 – 06/12/2026",
+  "code": "ĐA127",
+  "supervisor": "PGS.TS. Lê Anh Cường",
+  "students": [
+   "Phạm Huỳnh Quốc Đạt - 52300098",
+   "Hoàng Sinh Hùng - 52300106"
+  ],
+  "date": "03/12/2026",
+  "footer": "ĐA127 2026–2027 | Hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG | Báo cáo tuần 16 (Đợt 15)",
+  "title_vi": "Phát triển hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG với truy xuất căn cứ theo hiệu lực và kiểm chứng trích dẫn",
+  "title_en": "Developing a Vietnamese Legal Question Answering System based on Agentic-RAG with Temporally-Aware Legal Retrieval and Citation Verification"
+ },
+ "summary": "Tuần 16 (tương ứng Đợt 15 trên hệ thống ELIT: 30/11 – 06/12/2026) là tuần tổng kết và nộp hồ sơ cuối kỳ trước hạn chót 23:59 ngày 04/12/2026. Nhóm đã kiểm tra đồng bộ toàn bộ thành phần gói nộp ELIT (báo cáo Word hoàn chỉnh đã qua Turnitin, thư mục mã nguồn sạch, tệp readme.txt, bộ chỉ mục chroma_db.zip, 17 slide bảo vệ và Poster khổ A1), hoàn thiện bảng kế hoạch xuyên suốt 16 tuần để trình GVHD ký xác nhận, và đang hoàn tất bước cuối của video demo 4 kịch bản để đóng gói nộp ELIT vào ngày 03/12/2026.",
+ "ch1": {
+  "title": "TIẾN ĐỘ THỰC HIỆN VÀ KẾT QUẢ ĐẠT ĐƯỢC TUẦN NÀY",
+  "intro": "Tuần 16 (30/11 – 06/12/2026, tương ứng Đợt 15 trên hệ thống ELIT) là giai đoạn rà soát cuối cùng và đóng gói nộp báo cáo cuối kỳ (hạn chót 23:59 ngày 04/12/2026). Tính đến đầu tuần 16, toàn bộ mã nguồn, kết quả thực nghiệm RQ1–RQ4, quyển báo cáo cuối kỳ, kết quả kiểm tra Turnitin, bộ slide bảo vệ 17 trang và Poster khổ A1 đã hoàn tất; nhóm đang hoàn thiện nốt video demo 4 kịch bản và chuẩn bị trình GVHD ký xác nhận kế hoạch để đóng gói nộp ngày 03/12/2026.",
+  "sections": [
+   {
+    "h": "Rà soát tổng thể thành phần gói nộp ELIT",
+    "text": "Nhóm kiểm tra đối chiếu từng tệp trong danh mục hồ sơ nộp cuối kỳ trên hệ thống ELIT (tệp nén 52300098_52300106.zip) theo đúng hướng dẫn của Khoa CNTT.",
+    "table": {
+     "caption": "Bảng 1.1. Trạng thái các thành phần trong gói hồ sơ nộp ELIT",
+     "head": [
+      "Thành phần hồ sơ",
+      "Nội dung và quy cách kiểm tra",
+      "Tình trạng"
+     ],
+     "rows": [
+      [
+       "Báo cáo cuối kỳ",
+       "Tệp LeAnhCuong_52300098_52300106.docx đã chuẩn hóa mục lục La Mã (x–xii), 64 trang nội dung, 16 hình, 20 bảng; đã qua Turnitin; chờ ký cam đoan xuất PDF",
+       "Sẵn sàng xuất PDF"
+      ],
+      [
+       "Bảng kế hoạch thực hiện",
+       "Cập nhật đầy đủ tiến độ xuyên suốt Tuần 1–16 (Đợt 1–15), chuẩn bị trình GVHD ký xác nhận và scan PDF",
+       "Chuẩn bị xin chữ ký"
+      ],
+      [
+       "Thư mục mã nguồn",
+       "Xuất sạch từ git archive (không lẫn khóa API, .venv hay dữ liệu tạm), vượt qua toàn bộ 393 kiểm thử tự động pytest",
+       "Sẵn sàng"
+      ],
+      [
+       "Bộ chỉ mục & readme.txt",
+       "Gói chroma_db.zip (4 biến thể chỉ mục BGE-M3) kèm readme.txt hướng dẫn cài đặt, chạy Docker và tái lập số liệu RQ1–RQ4",
+       "Sẵn sàng"
+      ],
+      [
+       "Slide bảo vệ & Poster A1",
+       "17 slide bảo vệ có lời thuyết trình khoảng 12 phút (Slide bảo vệ - ĐA127.pptx) và Poster khổ A1 kèm mã QR GitHub",
+       "Sẵn sàng"
+      ],
+      [
+       "Video demo hệ thống",
+       "Minh họa 4 kịch bản hỏi đáp thực tế (tình huống, mốc thời gian năm 2020, ngoài phạm vi và tra cứu Điều)",
+       "Đang hoàn tất"
+      ]
+     ]
+    },
+    "after": "Toàn bộ mã nguồn, mô hình truy xuất kết hợp (BM25, Dense BGE-M3, RRF, Reranker) và đồ thị tác tử LangGraph giữ nguyên trạng thái ổn định kể từ mốc đóng băng tính năng, bảo đảm kết quả trong báo cáo hoàn toàn tái lập được từ gói mã nguồn nộp kèm."
+   },
+   {
+    "h": "Chuẩn bị thủ tục ký xác nhận và đóng gói nộp (30/11 – 03/12)",
+    "items": [
+     [
+      "Kế hoạch trình ký GVHD",
+      "hoàn thiện tệp kế hoạch tổng hợp đến Tuần 16, rà soát lề in và ngắt trang để phần bảng tuần cuối cùng khung chữ ký của PGS.TS. Lê Anh Cường hiển thị gọn trên một trang in."
+     ],
+     [
+      "Kiểm tra gói mã nguồn",
+      "rà soát tệp .gitignore và kịch bản trích xuất mã nguồn bằng git archive để bảo đảm không lộ tệp .env hay bộ nhớ đệm cá nhân, đồng thời giữ đủ dữ liệu kiểm thử 209 câu và kết quả eval/results/."
+     ],
+     [
+      "Hoàn tất video demo",
+      "đang hoàn thiện bản ghi hình 4 kịch bản trên giao diện web NiceGUI kết nối trực tiếp API FastAPI, dùng làm tư liệu minh họa và phương án dự phòng kỹ thuật trong buổi bảo vệ."
+     ]
+    ]
+   },
+   {
+    "h": "Chuẩn bị thuyết trình và phản biện",
+    "items": [
+     [
+      "Kịch bản thuyết trình 15 phút",
+      "rà soát phân bố thời lượng giữa 17 slide (khoảng 12 phút trình bày bài toán, kiến trúc, thực nghiệm RQ1–RQ4, hạn chế) và phần minh họa trực tiếp hệ thống (khoảng 3 phút)."
+     ],
+     [
+      "Môi trường chạy demo",
+      "kiểm tra cả hai chế độ vận hành gồm gọi trực tiếp API Gemini qua FastAPI và chế độ phát lại dữ liệu dự phòng không tốn hạn ngạch trên giao diện NiceGUI."
+     ],
+     [
+      "Nội dung ôn tập phản biện",
+      "tổng hợp các điểm kỹ thuật cốt lõi dễ được hỏi gồm công thức lọc hiệu lực theo ngày sự việc, sự đánh đổi giữa độ phủ và độ chính xác ở bước verify, và khoảng tin cậy bootstrap 95%."
+     ]
+    ]
+   },
+   {
+    "h": "Phần việc của từng thành viên",
+    "items": [
+     [
+      "Hoàng Sinh Hùng",
+      "tổng hợp báo cáo tiến độ và bảng kế hoạch Tuần 15–16 (Đợt 14–15), chuẩn bị bản in báo cáo và bảng kế hoạch để xin chữ ký xác nhận của GVHD, rà soát thể thức trang cam đoan và lời cảm ơn trước khi xuất PDF."
+     ],
+     [
+      "Phạm Huỳnh Quốc Đạt",
+      "hoàn tất video demo 4 kịch bản, kiểm tra lần cuối gói mã nguồn git archive cùng bộ chỉ mục chroma_db.zip và tệp readme.txt, chuẩn bị quy trình nén gói 52300098_52300106.zip nộp ELIT."
+     ]
+    ]
+   }
+  ]
+ },
+ "ch2": {
+  "title": "ĐÁNH GIÁ TIẾN ĐỘ SO VỚI KẾ HOẠCH CỦA KHOA",
+  "intro": "Đề tài thực hiện từ 15/08 đến 04/12/2026 (16 tuần thực hiện, tuần 17 trở đi bảo vệ phản biện). Tính đến đầu tuần 16, nhóm đã đi qua 98% quỹ thời gian trước hạn nộp và hoàn thành trọn vẹn các giai đoạn kỹ thuật cũng như viết báo cáo.",
+  "table": {
+   "caption": "Bảng 2.1. Đối chiếu kế hoạch toàn khóa và tình trạng hiện tại của nhóm",
+   "head": [
+    "Tuần",
+    "Giai đoạn theo đề cương",
+    "Tình trạng"
+   ],
+   "rows": [
+    [
+     "1 – 8",
+     "Giai đoạn 0 (15/08 – 08/10): khảo sát, đề cương",
+     "Hoàn thành"
+    ],
+    [
+     "8 – 9",
+     "Sprint 1 (09/10 – 14/10): dữ liệu và nền tảng",
+     "Hoàn thành"
+    ],
+    [
+     "9 – 10",
+     "Sprint 2 (15/10 – 21/10): truy xuất, RQ1, RQ2; báo cáo giữa kỳ 22/10",
+     "Hoàn thành"
+    ],
+    [
+     "10 – 11",
+     "Sprint 3 (22/10 – 28/10): tác tử Agentic-RAG",
+     "Hoàn thành sớm (16/10)"
+    ],
+    [
+     "11 – 12",
+     "Sprint 4 (29/10 – 04/11): tích hợp hệ thống, đánh giá câu trả lời",
+     "Hoàn thành"
+    ],
+    [
+     "12 – 13",
+     "Sprint 5 (05/11 – 15/11): thực nghiệm đầy đủ, đóng băng 12/11",
+     "Hoàn thành"
+    ],
+    [
+     "14 – 15",
+     "Sprint 6 (16/11 – 29/11): hoàn thiện báo cáo Word, Turnitin, slide, Poster A1",
+     "Hoàn thành"
+    ],
+    [
+     "16",
+     "Tuần nộp hồ sơ (30/11 – 04/12): chốt video, xin chữ ký GVHD, đóng gói nộp 03/12",
+     "Đang thực hiện (80%)"
+    ],
+    [
+     "17+",
+     "Bảo vệ trước hội đồng phản biện (theo lịch của Khoa)",
+     "Chưa đến hạn"
+    ]
+   ]
+  },
+  "verdict": [
+   [
+    "Tổng thể",
+    "đúng tiến độ đề ra: 76/79 hạng mục trong kế hoạch chi tiết đã hoàn tất hoàn toàn (96%), 3 hạng mục thủ tục cuối cùng (chốt video demo, ký xuất PDF kèm chữ ký GVHD, nộp tệp zip lên ELIT) đang được hoàn thiện cho mốc 03/12."
+   ],
+   [
+    "Chất lượng đầu ra",
+    "đạt đầy đủ các chỉ tiêu kỹ thuật của đề cương (Citation Precision 0,870 ≥ 0,85; 393 kiểm thử tự động đạt; báo cáo 6 chương chuẩn thể thức đã qua Turnitin; có thêm Poster khổ A1 và Docker)."
+   ],
+   [
+    "Mốc cam kết",
+    "hoàn tất xin chữ ký xác nhận của GVHD, đóng gói 52300098_52300106.zip và nộp trên hệ thống ELIT trong ngày 03/12/2026, sớm hơn 1 ngày so với hạn chót 23:59 ngày 04/12/2026."
+   ]
+  ]
+ },
+ "ch3": {
+  "title": "KẾ HOẠCH CHI TIẾT CHỐT NỘP VÀ BẢO VỆ CUỐI KỲ",
+  "intro": "Các bước công việc còn lại từ ngày 01/12 đến ngày bảo vệ phản biện được phân bổ chi tiết theo từng mốc ngày cụ thể như sau:",
+  "weeks": [
+   {
+    "name": "Mốc 1",
+    "dates": "01/12 – 02/12/2026",
+    "goal": "Chốt video & chữ ký",
+    "items": [
+     "Hoàn tất xuất tệp video demo 4 kịch bản và kiểm tra âm thanh, độ nét",
+     "Liên hệ trình GVHD ký xác nhận bảng kế hoạch thực hiện và scan thành tệp PDF",
+     "Hai sinh viên ký tên trang lời cảm ơn, cam đoan và xuất PDF báo cáo cuối kỳ"
+    ]
+   },
+   {
+    "name": "Mốc 2",
+    "dates": "03/12/2026",
+    "goal": "Đóng gói & nộp ELIT",
+    "items": [
+     "Đóng gói 52300098_52300106.zip gồm: báo cáo PDF, scan kế hoạch đã ký, thư mục source, chroma_db.zip, readme.txt",
+     "Giải nén thử sang thư mục độc lập để kiểm tra tính toàn vẹn của tệp nén",
+     "Tải gói hồ sơ lên hệ thống ELIT (dự phòng nguyên ngày 04/12 trước hạn 23:59)"
+    ]
+   },
+   {
+    "name": "Mốc 3",
+    "dates": "Sau 04/12/2026",
+    "goal": "Tập dượt & bảo vệ",
+    "items": [
+     "In quyển báo cáo cuối kỳ và chuẩn bị Poster khổ A1 mang theo buổi bảo vệ",
+     "Tập dượt thuyết trình phối hợp giữa hai thành viên bấm giờ dưới 15 phút",
+     "Bảo vệ đề tài trực tiếp trước hai giảng viên phản biện theo lịch của Khoa"
+    ]
+   }
+  ],
+  "after": "Nhóm duy trì nguyên tắc dự phòng 24 giờ trước hạn chót ELIT (23:59 ngày 04/12/2026) để tránh mọi sự cố đường truyền hoặc lỗi định dạng tệp tải lên."
+ },
+ "ch4": {
+  "title": "KHÓ KHĂN, RỦI RO VÀ GIẢI PHÁP KHẮC PHỤC",
+  "rows": [
+   [
+    "Thời gian từ đầu tuần 16 đến hạn nộp ELIT (04/12) ngắn, cần phối hợp nhịp nhàng khâu xin chữ ký GVHD",
+    "Đang thực hiện: đã chuẩn bị sẵn đầy đủ bản kế hoạch cập nhật đến Tuần 16 và bản báo cáo hoàn chỉnh để trình ký ngay trong ngày 01–02/12, dành ngày 03/12 để đóng gói nộp."
+   ],
+   [
+    "Dịch vụ API Gemini miễn phí có thể báo quá tải (503) lúc quay video demo hoặc khi demo trực tiếp trước hội đồng",
+    "Giảm thiểu: chọn khung giờ ổn định để chốt video demo 4 kịch bản; trong buổi bảo vệ dùng song song API trực tiếp và video demo / chế độ phát lại làm phương án dự phòng."
+   ],
+   [
+    "Nguy cơ thiếu tệp hoặc lẫn tệp nhạy cảm (.env) khi nén thủ công thư mục dự án dung lượng lớn",
+    "Đã phòng ngừa: trích xuất thư mục source bằng lệnh git archive HEAD kết hợp kiểm tra giải nén thử trước khi tải tệp 52300098_52300106.zip lên ELIT."
+   ],
+   [
+    "Lần chạy Docker đầu tiên trên máy chấm cần tải khoảng 7 GB mô hình BGE-M3 và reranker",
+    "Đang theo dõi: đã thuyết minh rõ dung lượng, thời gian tải và lệnh kiểm tra trong tệp readme.txt đặt ngay thư mục gốc gói nộp."
+   ],
+   [
+    "Giới hạn thực nghiệm của đề tài (văn bản gốc chưa hợp nhất sửa đổi, bộ chấm LLM dễ dãi ở Faithfulness, 32 câu temporal)",
+    "Chấp nhận, ghi vào giới hạn: đã phân tích trung thực tại Chương 5 và mục 6.2 của báo cáo, đồng thời chuẩn bị sẵn lập luận cho phần hỏi đáp phản biện."
+   ]
+  ],
+  "resolved": [
+   [
+    "Hoàn thiện thể thức báo cáo cuối kỳ trên Microsoft Word, kiểm tra Turnitin và thiết kế Poster khổ A1",
+    "đã hoàn thành trọn vẹn cuối tuần 15, sẵn sàng cho bước ký cam đoan và xuất bản PDF nộp cuối kỳ."
+   ]
+  ]
+ },
+ "notes": [
+  "Em chào thầy. Hôm nay nhóm em báo cáo tiến độ tuần 16, tương ứng Đợt 15 từ ngày 30/11 đến 06/12/2026 của đề tài ĐA127: Phát triển hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG với truy xuất căn cứ theo hiệu lực và kiểm chứng trích dẫn. Đây là tuần cuối cùng trước hạn chót nộp hồ sơ cuối kỳ ngày 04/12. Toàn bộ phần chuyên môn gồm báo cáo Word đã qua Turnitin, mã nguồn, 17 slide bảo vệ và Poster khổ A1 đã hoàn tất; nhóm đang hoàn thiện bước cuối của video demo và chuẩn bị xin chữ ký xác nhận của thầy để nộp ELIT ngày 03/12.",
+  "Đây là bức tranh tổng hợp của đề tài tính đến đầu tuần 16. Toàn bộ 393 kiểm thử tự động đạt 100%, báo cáo gồm 64 trang nội dung chính kèm phần đầu La Mã đã kiểm tra xong Turnitin, bộ 17 slide bảo vệ và Poster khổ A1 đã sẵn sàng, đạt 76 trên 79 hạng mục kế hoạch. Trong hai ngày tới nhóm hoàn tất video demo bốn kịch bản, xin chữ ký xác nhận kế hoạch của thầy, xuất PDF và nộp gói zip lên ELIT ngày 03/12.",
+  "Kết quả thứ nhất trong tuần là rà soát đồng bộ sáu thành phần bắt buộc của gói nộp ELIT. Báo cáo cuối kỳ đã sẵn sàng để ký tên và xuất PDF; bảng kế hoạch thực hiện đã cập nhật đủ 16 tuần để trình thầy ký; thư mục mã nguồn trích xuất bằng git archive, gói chỉ mục chroma_db.zip, tệp hướng dẫn readme.txt cùng slide bảo vệ và Poster đều đã hoàn chỉnh; riêng video demo bốn kịch bản đang ở khâu hoàn tất cuối.",
+  "Kết quả thứ hai là chuẩn bị quy trình ký xác nhận và đóng gói an toàn. Bảng kế hoạch Excel tuần 16 được căn chỉnh lại lề và ngắt trang để các tuần cuối cùng khung chữ ký của thầy nằm gọn trên một trang in. Với mã nguồn, nhóm dùng git archive để tự động loại bỏ tệp cấu hình khóa cá nhân và dữ liệu tạm, bảo đảm gói nộp sạch và tái lập đúng số liệu thực nghiệm.",
+  "Kết quả thứ ba là chuẩn bị cho buổi bảo vệ trước hội đồng phản biện. Nhóm phân bổ thời lượng 15 phút gồm khoảng 12 phút trình bày 17 slide và 3 phút minh họa trực tiếp hệ thống, đồng thời chuẩn bị cả chế độ gọi API trực tiếp lẫn phương án phát lại dự phòng và ôn tập kỹ các câu hỏi xoay quanh bốn câu hỏi nghiên cứu RQ1 đến RQ4.",
+  "Về phân công trong tuần cuối: bạn Hùng phụ trách hoàn thiện bộ báo cáo tiến độ và bảng kế hoạch tuần 16, chuẩn bị hồ sơ in ấn và liên hệ xin chữ ký xác nhận của thầy, kiểm tra trang ký cam đoan trước khi xuất PDF. Bạn Đạt phụ trách hoàn tất video demo bốn kịch bản, kiểm tra gói mã nguồn git archive cùng bộ chỉ mục chroma_db.zip và thực hiện đóng gói tệp zip nộp ELIT.",
+  "Đối chiếu với kế hoạch toàn khóa từ ngày 15/08, các Sprint từ 1 đến 6 đều đã hoàn thành. Tuần 16 là tuần đóng gói nộp hồ sơ hiện đạt khoảng 80% khối lượng chuẩn bị, bám sát mục tiêu hoàn tất nộp trên hệ thống ELIT vào ngày 03/12, sớm hơn một ngày so với hạn chót 23:59 ngày 04/12.",
+  "Lộ trình chốt nộp và bảo vệ được chia thành ba mốc ngắn hạn. Trong ngày 01 và 02/12, nhóm hoàn tất xuất video demo, xin chữ ký xác nhận của thầy vào bảng kế hoạch và xuất PDF báo cáo cuối kỳ. Trong ngày 03/12, nhóm nén tệp 52300098_52300106.zip, giải nén kiểm tra thử rồi tải lên ELIT. Sau ngày 04/12, hai thành viên tập dượt thuyết trình bấm giờ và chuẩn bị bảo vệ theo lịch của Khoa.",
+  "Về quản trị rủi ro giai đoạn cuối, nhóm ưu tiên cao nhất cho việc trình ký bảng kế hoạch đúng hạn trong ngày 01 đến 02/12 và kiểm tra giải nén thử gói zip để không thiếu tệp hay lộ khóa cá nhân. Rủi ro quá tải 503 từ phía máy chủ Gemini khi demo được giảm thiểu bằng việc kết hợp video ghi hình sẵn và chế độ dự phòng trên giao diện.",
+  "Tóm lại, đề tài đã hoàn thành toàn bộ mục tiêu nghiên cứu, thực nghiệm và ấn phẩm học thuật gồm báo cáo cuối kỳ, kiểm tra Turnitin, bộ slide bảo vệ và Poster khổ A1. Nhóm đang hoàn tất video demo và rất mong nhận được chữ ký xác nhận kế hoạch của thầy để đóng gói nộp đúng hạn lên ELIT vào ngày 03/12. Em xin trân trọng cảm ơn thầy đã hướng dẫn và đồng hành cùng nhóm trong suốt học kỳ."
+ ]
+}
