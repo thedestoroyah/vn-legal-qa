@@ -374,16 +374,13 @@ def build_poster(out_path: Path = OUT_PPTX) -> Path:
     tf_title = add_textbox(slide, 3.42, 6.65, 42.30, 6.20, valign=MSO_ANCHOR.MIDDLE)
     p_title = tf_title.paragraphs[0]
     p_title.line_spacing = 1.14
-    style_run(p_title.add_run(), "Đề tài: ", 35, font=FONT_XBOLD, bold=True, color=COL_CREAM)
-    style_run(
-        p_title.add_run(),
-        "Phát triển hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG "
-        "với truy xuất căn cứ theo hiệu lực và kiểm chứng trích dẫn",
-        35,
-        font=FONT_SEMI,
-        bold=True,
-        color=COL_WHITE,
-    )
+    style_run(p_title.add_run(), "Đề tài: ", 32, font=FONT_XBOLD, bold=True, color=COL_CREAM)
+    # xuống dòng chủ động sau "Agentic-RAG": để tự ngắt thì PowerPoint bẻ ở dấu gạch nối
+    style_run(p_title.add_run(), "Phát triển hệ thống hỏi đáp pháp luật Việt Nam dựa trên Agentic-RAG",
+              32, font=FONT_SEMI, bold=True, color=COL_WHITE)
+    p_title.add_line_break()
+    style_run(p_title.add_run(), "với truy xuất căn cứ theo hiệu lực và kiểm chứng trích dẫn",
+              32, font=FONT_SEMI, bold=True, color=COL_WHITE)
 
     tf_authors = add_textbox(slide, 3.42, 13.45, 42.50, 1.85, valign=MSO_ANCHOR.MIDDLE)
     p_auth = tf_authors.paragraphs[0]
@@ -426,20 +423,22 @@ def build_poster(out_path: Path = OUT_PPTX) -> Path:
         p_a1.add_run(),
         "Mô hình ngôn ngữ lớn dễ trích sai điều khoản hoặc áp dụng văn bản hết hiệu lực "
         "tại thời điểm xảy ra sự việc. Đề tài xây dựng hệ thống hỏi đáp pháp luật Việt Nam dựa trên ",
-        21.0,
+        20.0,
     )
-    style_run(p_a1.add_run(), "Agentic-RAG", 21.0, font=FONT_SEMI, bold=True, color=COL_NAVY)
-    style_run(p_a1.add_run(), " trên ", 21.0)
-    style_run(p_a1.add_run(), "5 văn bản luật", 21.0, font=FONT_SEMI, bold=True, color=COL_NAVY)
+    style_run(p_a1.add_run(), "Agentic-RAG", 20.0, font=FONT_SEMI, bold=True, color=COL_NAVY)
+    style_run(p_a1.add_run(), " trên ", 20.0)
+    style_run(p_a1.add_run(), "5 văn bản luật", 20.0, font=FONT_SEMI, bold=True, color=COL_NAVY)
     style_run(
         p_a1.add_run(),
         " (BLDS 2015, BLLĐ 2012 hết hiệu lực, BLLĐ 2019, LDN 2020, LTM 2005), tập trung vào "
-        "lọc căn cứ theo ngày sự việc và kiểm chứng trích dẫn tới từng Khoản.",
-        21.0,
+        "lọc căn cứ theo ngày sự việc và kiểm chứng trích dẫn tới từng Khoản. ",
+        20.0,
     )
+    style_run(p_a1.add_run(), "Điểm mới: ", 20.0, font=FONT_SEMI, bold=True, color=COL_NAVY)
+    style_run(p_a1.add_run(), "chọn phiên bản luật theo ngày sự việc và đo riêng từng thành phần tác tử.", 20.0)
 
     # Ví dụ ngắn gọn BLLĐ 2012 vs 2019 ngay dưới phần tóm tắt
-    ex_box_y = cy_l1 + 7.55
+    ex_box_y = cy_l1 + 8.00
     add_box(slide, X_L, ex_box_y, COL_W, 4.70, fill=COL_SOFT_BG, border=COL_BORDER, border_pt=1.0, radius=0.05)
     add_box(slide, X_L, ex_box_y, 0.22, 4.70, fill=COL_NAVY, border=None, rect=True)
     tf_ex = add_textbox(slide, X_L + 0.55, ex_box_y + 0.24, COL_W - 0.85, 4.22, valign=MSO_ANCHOR.MIDDLE)
@@ -478,7 +477,7 @@ def build_poster(out_path: Path = OUT_PPTX) -> Path:
         ("4.853 Khoản", "1.693 Điều từ 5 bộ luật, luật", COL_NAVY),
         ("0,844  Hit@5", "Truy xuất lai (chỉ tiêu ≥ 0,80)", COL_GREEN),
         ("0,870  Citation P", "Độ chính xác trích dẫn (≥ 0,85)", COL_GREEN),
-        ("96 / 97  Mồi sai", "Bị chặn bởi lớp kiểm chứng", COL_GOLD),
+        ("96 / 97  bị chặn", "Trích dẫn sai cố ý chèn vào", COL_GOLD),
     ]
     kgap = 0.70
     kw = (FULL_W - 3 * kgap) / 4
@@ -573,7 +572,7 @@ def build_poster(out_path: Path = OUT_PPTX) -> Path:
         cy_l3 + 1.12,
         [6.80, 4.10, 3.80, 4.50, 4.00],
         1.18,
-        ["Cấu hình", "Citation P", "Citation R", "Đúng phiên bản", "Correctness"],
+        ["Cấu hình", "Citation P", "Citation R", "Đúng phiên bản (32)", "Correctness (132)"],
         [
             ["full (Đầy đủ)", "0,870", "0,825", "0,750", "0,871"],
             ["baseline (RAG)", "0,795*", "0,810", "0,500*", "0,826"],
@@ -588,17 +587,19 @@ def build_poster(out_path: Path = OUT_PPTX) -> Path:
     # Kết luận ngắn gọn ngay dưới bảng
     tf_conc = add_textbox(slide, X_L, cy_l3 + 8.85, COL_W, 6.80)
     conc_items = [
-        ("Tập giữ riêng 30 câu: ", "Chốt sau khi cố định prompt, đạt Citation P = 0,978."),
-        ("Đóng gói sẵn sàng: ", "Docker Compose 2 dịch vụ (api, ui) và 393 kiểm thử tự động đạt 100%."),
-        ("Hướng phát triển: ", "Mở rộng Nghị định, Thông tư và quản lý hiệu lực tới cấp Điều, Khoản."),
+        ("Kết luận: ", "router tăng đúng phiên bản 0,250*; verify đổi recall lấy precision; grade chưa có lợi ích đo được."),
+        ("Tập giữ riêng 30 câu: ", "soạn sau khi chốt prompt, Citation P = 0,978."),
+        ("Hạn chế: ", "prompt chỉnh trên tập kiểm thử, bộ chấm tự động dễ dãi, cỡ mẫu nhỏ."),
+        ("Đóng gói: ", "Docker Compose (api, ui), 393 kiểm thử tự động đạt."),
+        ("Hướng phát triển: ", "thêm Nghị định, Thông tư; quản lý hiệu lực tới cấp Điều, Khoản."),
     ]
     for ci_idx, (c_head, c_body) in enumerate(conc_items):
         p = tf_conc.paragraphs[0] if ci_idx == 0 else tf_conc.add_paragraph()
         if ci_idx > 0:
-            p.space_before = Pt(7)
-        p.line_spacing = 1.20
-        style_run(p.add_run(), "• " + c_head, 18.5, font=FONT_SEMI, bold=True, color=COL_NAVY)
-        style_run(p.add_run(), c_body, 18.5, color=COL_TEXT)
+            p.space_before = Pt(5)
+        p.line_spacing = 1.15
+        style_run(p.add_run(), "• " + c_head, 17.5, font=FONT_SEMI, bold=True, color=COL_NAVY)
+        style_run(p.add_run(), c_body, 17.5, color=COL_TEXT)
 
     # Cột phải Tầng 3: Biểu đồ RQ4 lớn + nhận xét cô đọng
     cy_r3 = add_heading(slide, X_R, y3, COL_W, "LỌC THEO HIỆU LỰC THỜI GIAN (RQ4)")
@@ -629,7 +630,7 @@ def build_poster(out_path: Path = OUT_PPTX) -> Path:
     style_run(
         pr4.add_run(),
         ", vượt có ý nghĩa thống kê (+0,312*) so với chỉ dùng văn bản hiện hành (current: 0,438) "
-        "và cao hơn không lọc (any: 0,562).",
+        "và cao hơn không lọc (any: 0,562), nhưng chênh lệch với any chưa có ý nghĩa thống kê.",
         19.0,
     )
 
