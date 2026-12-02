@@ -20,8 +20,10 @@
 | `docs/superpowers/specs/2026-11-03-heldout-prereg.md` | Chốt trước tập giữ riêng 30 câu |
 | `docs/rubric.md`, `docs/judge_review.md` | Thang chấm tay, nhận xét prompt chấm |
 | `docs/sprints/`, `docs/superpowers/plans/` | Thẻ việc của Hùng, plan của Đạt theo sprint |
-| `docs/report/` | Bản nháp các chương và file báo cáo |
-| `docs/defense/` | Slide bảo vệ, sinh bằng `build_slides.js` |
+| `docs/report/` | Báo cáo cuối `LeAnhCuong_52300098_52300106.docx/.pdf` (bản đã sửa tay, là nguồn sự thật); 6 chương `.md` là bản nháp cũ hơn docx |
+| `docs/defense/` | Slide bảo vệ (`build_slides.js`, 17 slide) và slide báo cáo tiến độ cho GVHD (`build_gvhd_slides.js`, 9 slide), đều có lời thuyết trình |
+| `docs/poster/` | Poster A1 khổ `.pptx` + `.png` (bản cuối do Đạt sửa tay; `build_poster.py` không còn tái tạo đúng bản này) |
+| `docs/tom_tat_bao_cao.md` | Tóm tắt báo cáo để báo cáo miệng với GVHD |
 
 ## Kiến trúc
 
@@ -64,7 +66,6 @@ python -m eval.agent_eval report --rq rq3 --common --ci --out eval/results/<tên
 uvicorn src.api.main:app --port 8000       # backend
 python -m src.ui.web.main                  # giao diện NiceGUI, http://127.0.0.1:8080
 docker compose up --build                  # API + giao diện bằng Docker (cần .env, chroma_db/; xem README mục 1)
-python docs/report/build_report.py         # báo cáo: 6 chương .md -> docs/report/final_52300098_52300106.docx (cần pandoc)
 node docs/defense/build_slides.js          # slide bảo vệ (cần pptxgenjs@3.12.0 qua NODE_PATH)
 ```
 
@@ -77,5 +78,5 @@ Biến môi trường: xem `.env.example`. Không commit `.env`, không dán key
 - Sửa code thì thêm hoặc sửa test trong `tests/`. Đừng sửa test cho pass nếu chưa hiểu vì sao test hỏng; nhiều test giữ một quyết định thiết kế (ví dụ `test_reindex_without_rebuild_clears_stale_fields`).
 - Sửa định dạng dữ liệu hoặc API thì sửa cả Phụ lục A trong đề cương.
 - Số liệu trong báo cáo lấy từ `eval/results/*.md`, không chép tay từ chat.
-- Báo cáo docx là file sinh ra: sửa `docs/report/chuong*_draft.md`, `phan_dau.md`, `tai_lieu_tham_khao.md` rồi chạy lại `build_report.py`; không sửa thẳng docx (trừ cập nhật mục lục, danh mục bằng Word hoặc OnlyOffice và ký tên ở bản nộp; chú thích hình/bảng là chữ ghi sẵn, không có trường số, vì OnlyOffice tính sai STYLEREF và SEQ; danh mục hình/bảng do script sinh tĩnh, mỗi dòng có trường PAGEREF, vì OnlyOffice không dựng được `TOC \t`). Script dùng thẳng mẫu đúng của khoa cho môn Dự án làm khung: `docs/report/HƯỚNG DẪN BÁO CÁO/3. Template báo cáo/DỰ ÁN CNTT/TemplateCacMonDuAnVaThucTap_KhoaCNTT.dotx` (không sửa file này; quy định trình bày, cách nộp trong cùng thư mục `HƯỚNG DẪN BÁO CÁO/`). Bìa, tên, chuyên ngành, GVHD điền bằng `FRONT_TEXT` trong `build_report.py`; lời cảm ơn, tóm tắt, viết tắt ở `phan_dau.md`. `docs/managements/Template_VN.dotx` là mẫu báo cáo môn học, không dùng.
+- Báo cáo docx đã chốt: từ 24/11 Hùng sửa tay thẳng trên `docs/report/LeAnhCuong_52300098_52300106.docx` (đổi tên từ `final_52300098_52300106.docx`), nên docx là nguồn sự thật và 6 chương `.md` đã cũ. **Không chạy `docs/report/build_report.py`** (script vẫn ghi `final_…docx`, nhưng `.md` không còn khớp). Cần sửa báo cáo thì sửa docx rồi xuất PDF; chú thích hình/bảng là chữ ghi sẵn (không có trường số), danh mục hình/bảng là danh mục tĩnh có trường PAGEREF. Khung gốc là mẫu của khoa cho môn Dự án (`docs/report/HƯỚNG DẪN BÁO CÁO/3. Template báo cáo/DỰ ÁN CNTT/TemplateCacMonDuAnVaThucTap_KhoaCNTT.dotx`, không sửa file này; quy định trình bày, cách nộp trong cùng thư mục `HƯỚNG DẪN BÁO CÁO/`). `docs/managements/Template_VN.dotx` là mẫu báo cáo môn học, không dùng.
 - Quy ước viết báo cáo (Đạt, 18/11): chữ trong bảng cỡ 13 như thân bài; chỉ tiêu mục có số (Chương 1, 1.1, 1.2.1) in đậm, thân bài và ô bảng không in đậm (trừ dòng chú thích `**Hình X.Y.**`/`**Bảng X.Y.**`, là cú pháp của script); không đường kẻ ngang `---`; tránh mũi tên và gạch ngang nối ý, câu bị động dịch sát tiếng Anh (viết hoặc sửa văn xuôi thì dùng skill vn-humanizer).

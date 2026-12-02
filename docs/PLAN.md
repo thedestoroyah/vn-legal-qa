@@ -147,18 +147,18 @@ Plan: `docs/superpowers/plans/2026-11-16-sprint6-dat.md`; thẻ Hùng: `docs/spr
 - [x] Task 2 — Dockerfile và docker-compose (dịch vụ api và ui, gắn chroma_db, cache mô hình, cache LLM). → Đạt kiểm bằng trình duyệt 16/11: `docker compose up --build` chạy được, giao diện nối API.
 - [x] Task 3 — README: chạy bằng Docker, cài đặt, dữ liệu và chỉ mục, tái lập từng bảng số liệu RQ1–RQ4.
 - [x] Task 4 — Dọn mã nguồn: lint lỗi pyflakes, xóa file thừa, toàn bộ kiểm thử đạt.
-- [ ] Task 5 — Rà soát kỹ thuật toàn bộ báo cáo; kiểm tra Turnitin. → 16/11: đối chiếu quy định trình bày và Rubric, viết lại Chương 3, mọi Hình/Bảng được nhắc theo số; Đạt đọc lại toàn bộ và đồng ý. 18/11: bảng cỡ 13, bỏ in đậm ở thân bài, viết lại văn phong. Còn Turnitin.
+- [x] Task 5 — Rà soát kỹ thuật toàn bộ báo cáo; kiểm tra Turnitin. → 16/11: đối chiếu quy định trình bày và Rubric, viết lại Chương 3, mọi Hình/Bảng được nhắc theo số; Đạt đọc lại toàn bộ và đồng ý. 18/11: bảng cỡ 13, bỏ in đậm ở thân bài, viết lại văn phong. 02/12: Turnitin 3% (ngưỡng 20%), đã có biên nhận.
 - [x] Vẽ lại Hình 4.1 (kiến trúc) và 4.2 (đồ thị tác tử) bằng draw.io theo code (10/11); ảnh cũ giữ lại là `assets/diagrams/architecture_old.png`, `agent_graph_old.png`.
 
 ### Hoàng Sinh Hùng
 
 - [ ] ~~H22 — Giao diện bớt "kiểu AI" (bỏ nút đánh giá không lưu, gradient, hiệu ứng động; đổi nhãn; nhãn riêng khi dùng dữ liệu dự phòng); chụp lại ảnh.~~ → hủy 10/11: Đạt chạy thử plan `docs/superpowers/plans/2026-11-10-h22-ui-dat.md` rồi quyết định giữ giao diện cũ.
 - [x] Vá 2 lỗi sai sự thật của giao diện (thay H22, 10/11): số Điều/Khoản đếm từ `data/processed` (1.693 / 4.853, trước ghi cứng 2.275 / 5.427); thanh bên ghi "Dự phòng: chỉ BM25" khi không nối được API; chụp lại ảnh trang chủ.
-- [ ] H23 — Ghép báo cáo theo mẫu TDTU (mục lục, danh mục hình và bảng, tóm tắt, tài liệu tham khảo APA). → Đạt làm thay từ 10/11: `python docs/report/build_report.py` sinh `docs/report/final_52300098_52300106.docx` từ 6 chương Markdown (khung: mẫu Dự án của khoa `docs/report/HƯỚNG DẪN BÁO CÁO/3. Template báo cáo/DỰ ÁN CNTT/TemplateCacMonDuAnVaThucTap_KhoaCNTT.dotx`, đổi từ khung cũ `khung_TDTU.docx` ngày 11/11). Còn: cập nhật mục lục bằng Word hoặc OnlyOffice (F9; chú thích không còn trường STYLEREF, SEQ; từ 19/11 danh mục hình, bảng là danh mục tĩnh có trường PAGEREF và số trang ghi sẵn), ký tên, xuất PDF.
+- [x] H23 — Ghép báo cáo theo mẫu TDTU (mục lục, danh mục hình và bảng, tóm tắt, tài liệu tham khảo APA). → Đạt làm thay từ 10/11: `python docs/report/build_report.py` sinh `docs/report/final_52300098_52300106.docx` từ 6 chương Markdown (khung: mẫu Dự án của khoa `docs/report/HƯỚNG DẪN BÁO CÁO/3. Template báo cáo/DỰ ÁN CNTT/TemplateCacMonDuAnVaThucTap_KhoaCNTT.dotx`, đổi từ khung cũ `khung_TDTU.docx` ngày 11/11). Xong: từ 24/11 Hùng sửa tay trực tiếp bản docx (đổi tên thành `LeAnhCuong_52300098_52300106.docx`, sửa nội dung, mục lục, danh mục) nên `build_report.py` không còn dùng được; 02/12 ghi ngày ký 04/12/2026, ký và xuất PDF `LeAnhCuong_52300098_52300106.pdf`.
 - [x] H24 — Slide bảo vệ (15–20 slide): vấn đề → câu hỏi nghiên cứu → kiến trúc → demo → kết quả RQ1–RQ4 → hạn chế và hướng phát triển. → Đạt làm 16/11: `docs/defense/build_slides.js` sinh `docs/defense/Slide bảo vệ - ĐA127.pptx` (17 slide, có lời thuyết trình khoảng 12 phút); còn tập nói bấm giờ.
 - [x] H26 — Sửa sơ đồ activity theo code (7 điểm) và vẽ 4 hình Chương 3 (Hình 3.1–3.4); bỏ Hình 3.5, dẫn sang Hình 4.2. → Đạt làm thay 16/11; activity thành Hình 4.8.
-- [ ] H25 — Video demo (Đạt nhận từ 16/11) 3–5 phút với 4 kịch bản: câu tình huống, câu có mốc thời gian năm 2020, câu ngoài phạm vi bị từ chối, câu tra cứu trực tiếp điều luật.
+- [ ] ~~H25 — Video demo (Đạt nhận từ 16/11) 3–5 phút với 4 kịch bản: câu tình huống, câu có mốc thời gian năm 2020, câu ngoài phạm vi bị từ chối, câu tra cứu trực tiếp điều luật.~~ → hủy 03/12: ELIT không yêu cầu nộp video demo (Đạt xác nhận).
 
 ### Cả hai
 
-- [ ] 27/11: báo cáo hoàn chỉnh. 28/11–03/12: rà soát, dự phòng và tập dượt bảo vệ. Nộp ELIT một file `52300098_52300106.zip`: báo cáo PDF, scan kế hoạch có chữ ký GVHD, thư mục source (kèm `readme.txt`, `chroma_db.zip`), trước 1 tuần so với ngày công bố hội đồng, hạn chót 23:59 04/12.
+- [ ] Báo cáo hoàn chỉnh 02/12; gói nộp đóng xong 03/12: `LeAnhCuong_52300098_52300106.zip` (194 MB) gồm báo cáo docx và PDF, báo cáo Turnitin, scan kế hoạch có chữ ký GVHD, poster (.pptx, .png), `data/`, `source_code/` (kèm `readme.txt`, `chroma_db.zip`). Còn: nhóm trưởng nộp lên ELIT, hạn chót 23:59 04/12 (xem HANDOFF mục 2).

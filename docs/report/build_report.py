@@ -1,5 +1,8 @@
 """Ghép 6 chương Markdown (docs/report/chuong*_draft.md) thành báo cáo docx theo mẫu Dự án của khoa CNTT.
 
+KHÔNG CHẠY NỮA (03/12/2026): từ 24/11 báo cáo cuối `LeAnhCuong_52300098_52300106.docx` được sửa tay thẳng
+trên docx và đã nộp, các file .md không còn khớp. Script giữ lại để tham khảo cách dựng báo cáo.
+
 Chạy từ thư mục gốc repo (cần lệnh `pandoc`):
     python docs/report/build_report.py            # ra docs/report/final_52300098_52300106.docx
     python docs/report/build_report.py --strict   # thoát mã 1 nếu còn cảnh báo (ảnh thiếu, ghi chú nháp)
